@@ -1,1 +1,3 @@
-Here are features that the desktop app can do:
+Here are features what the desktop app can do:
+
+* You can add 
