@@ -17,7 +17,7 @@ Creating a customizable stock inventory Management software for business to use 
     + React
     + Electron
 
-  + Backend
+  + [Backend](https://github.com/jazoomi/Stock-Inventory-Management-System/wiki/API-Documentation#backend)
 
 + [FAQ](https://github.com/jazoomi/Stock-Inventory-Management-System/wiki/FAQ)
 
