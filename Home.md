@@ -6,6 +6,8 @@ Welcome to the Stock-Inventory-Management-System wiki!
 
 + [Architecture](https://github.com/jazoomi/Stock-Inventory-Management-System/wiki/Architecture)
 
+- [Guides](https://github.com/jazoomi/Stock-Inventory-Management-System/wiki/Guides)
+
 + Frontend (src)
 
   + React
