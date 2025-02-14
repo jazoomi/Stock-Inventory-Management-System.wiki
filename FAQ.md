@@ -1,2 +1,2 @@
-# Here are FAQ for users:
+Here are FAQ for users:
 
