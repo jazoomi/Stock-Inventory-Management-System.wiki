@@ -17,8 +17,6 @@ Creating a customizable stock inventory Management software for business to use 
 
 - Backend
 
-  - 
-
 + FAQ
 
 - Challenges
