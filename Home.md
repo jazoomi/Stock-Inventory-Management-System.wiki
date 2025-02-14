@@ -22,10 +22,3 @@ Creating a customizable stock inventory Management software for business to use 
 + FAQ
 
 - Challenges
-***
-
-***
-
-***
-
-***
