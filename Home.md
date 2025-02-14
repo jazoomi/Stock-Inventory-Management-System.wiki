@@ -10,7 +10,7 @@ Creating a customizable stock inventory Management software for business to use 
 
 - [Guides of App](https://github.com/jazoomi/Stock-Inventory-Management-System/wiki/Guides)
 
-+ API Documentations
++ [API Documentation](https://github.com/jazoomi/Stock-Inventory-Management-System/wiki/API-Documentation#backend)
 
   + Frontend (src)
 
