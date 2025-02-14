@@ -1,7 +1,12 @@
 Welcome to the Stock-Inventory-Management-System wiki!
 
-+ Categories
+# Categories
 
-  + Frontend
++ Frontend
 
-  + Backend
+  + React
+  + Electron
+
+- Backend
+
+  - 
