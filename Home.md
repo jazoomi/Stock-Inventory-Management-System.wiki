@@ -4,7 +4,7 @@ Welcome to the Stock-Inventory-Management-System wiki!
 
 - [Getting Started](https://github.com/jazoomi/Stock-Inventory-Management-System/wiki/Getting-Started)
 
-+ [Architecture](https://github.com/jazoomi/Stock-Inventory-Management-System/wiki/Architecture)
++ [Architecture (Design)](https://github.com/jazoomi/Stock-Inventory-Management-System/wiki/Architecture)
 
 - [Guides](https://github.com/jazoomi/Stock-Inventory-Management-System/wiki/Guides)
 
