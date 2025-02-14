@@ -1,1 +1,7 @@
-These are the footers
+Setup is this:
+
+npm i
+
+npm run build
+
+npm run dev:electron
