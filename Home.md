@@ -2,6 +2,8 @@ Welcome to the Stock-Inventory-Management-System wiki!
 
 Creating a customizable stock inventory Management software for business to use to keep track of inventory.
 
+You can also read our visions, planning, user stories, and features of our desktop app in README.md. 
+
 # Categories
 
 - [Getting Started](https://github.com/jazoomi/Stock-Inventory-Management-System/wiki/Getting-Started)
