@@ -1,4 +1,7 @@
 Welcome to the Stock-Inventory-Management-System wiki!
+
+***
+
 Creating a customizable stock inventory Management software for business to use to keep track of inventory.
 
 # Categories
@@ -21,3 +24,10 @@ Creating a customizable stock inventory Management software for business to use 
 + FAQ
 
 - Challenges
+***
+
+***
+
+***
+
+***
