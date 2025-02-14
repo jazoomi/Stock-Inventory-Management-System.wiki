@@ -21,4 +21,4 @@ Creating a customizable stock inventory Management software for business to use 
 
 + [FAQ](https://github.com/jazoomi/Stock-Inventory-Management-System/wiki/FAQ)
 
-- Challenges
+- [Challenges](https://github.com/jazoomi/Stock-Inventory-Management-System/wiki/Challenges)
