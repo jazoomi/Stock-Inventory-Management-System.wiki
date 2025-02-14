@@ -1,4 +1,4 @@
-Setup is this:
+Setup your VS Code:
 
 npm i
 
