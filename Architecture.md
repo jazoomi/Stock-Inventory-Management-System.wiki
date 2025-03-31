@@ -1,8 +1,8 @@
-# Beginning of the project,
+# Beginning of the project
 Here is the desktop app design
 ![Project Design #2](https://github.com/user-attachments/assets/5830a3c4-37ae-4bf9-a013-67ff3f51b7ac)
 
-# After itr3,
+# After itr3
 ## Home
 ![image](https://github.com/user-attachments/assets/8b06d242-6f47-4c05-9f92-eea79a74f0b1)
 
