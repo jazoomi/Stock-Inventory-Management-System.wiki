@@ -21,6 +21,9 @@ You can also read our visions, planning, user stories, and features of our deskt
 
   + [Backend](https://github.com/jazoomi/Stock-Inventory-Management-System/wiki/API-Documentation#backend)
 
+    + [Node.js](https://github.com/jazoomi/Stock-Inventory-Management-System/wiki/API-Documentation#nodejs)
+    + [SQLite - Database] (https://github.com/jazoomi/Stock-Inventory-Management-System/wiki/API-Documentation#sqlite---database)
+
 + [FAQ](https://github.com/jazoomi/Stock-Inventory-Management-System/wiki/FAQ)
 
 - [Challenges](https://github.com/jazoomi/Stock-Inventory-Management-System/wiki/Challenges)
