@@ -10,6 +10,9 @@ You can also read our visions, planning, user stories, and features of our deskt
 
 + [Architecture (Design)](https://github.com/jazoomi/Stock-Inventory-Management-System/wiki/Architecture)
 
+    + [Beginning of the project](https://github.com/jazoomi/Stock-Inventory-Management-System/wiki/Architecture#beginning-of-the-project)
+    + [After itr3](https://github.com/jazoomi/Stock-Inventory-Management-System/wiki/Architecture#after-itr3)
+
 - [Guides of App](https://github.com/jazoomi/Stock-Inventory-Management-System/wiki/Guides)
 
 + [API Documentation](https://github.com/jazoomi/Stock-Inventory-Management-System/wiki/API-Documentation#backend)
