@@ -5,3 +5,9 @@ Q1. Do I need an internet connection to use this desktop app?
 
 Q2. What should I do if I encounter error?
 * Try to restart the app again. If it does not work, contact to one of our group project members with the error details. 
+
+Q3. How to run this application?
+* See the "Getting Started"
+
+Q4. What are the features which this application has?
+* Check out "Guides of App"
