@@ -15,6 +15,11 @@ You can also read our visions, planning, user stories, and features of our deskt
 
 - [Guides of App](https://github.com/jazoomi/Stock-Inventory-Management-System/wiki/Guides)
 
+    - Ingredients page
+    - Recipe Manager page
+    - Combo Meal page
+    - Cost Calculator page
+
 + [API Documentation](https://github.com/jazoomi/Stock-Inventory-Management-System/wiki/API-Documentation#backend)
 
   + [Frontend (src)](https://github.com/jazoomi/Stock-Inventory-Management-System/wiki/API-Documentation#frontend-src)
